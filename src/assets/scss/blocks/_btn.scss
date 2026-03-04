@@ -1,0 +1,66 @@
+.btn {
+    padding: 16px 39px;
+    border-radius: 28px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 24px;
+    color: $color-white;
+    background-color: $color-blue-jeans;
+    cursor: pointer;
+    display: block;
+    border: none;
+
+    &:hover {
+        background-color: $color-east-bay;
+    }
+
+    &--secondary {
+        border: 1px solid $color-black-40;
+        background-color: $color-montana;
+
+        &:hover {
+            background-color: $color-bank-vault;
+        }
+    }
+
+    &--icon {
+        border: 1px solid $color-black-40;
+        background-color: $color-carbon;
+        padding: 16px 21px;
+        display: flex;
+        align-items: center;
+
+        &:hover {
+            background-color: $color-bank-vault;
+        }
+    }
+
+    &--round {
+        border-radius: 50%;
+        width: 48px;
+        height: 48px;
+        padding: 12px;
+        background-color: $color-white;
+        
+        &:hover {
+            background-color: $color-bank-vault;
+        }
+    }
+
+    &--text {
+        padding: 0;
+        background-color: initial;
+        color: $color-black;
+
+        &:hover {
+            background-color: unset;
+            color: $color-bank-vault;
+        }
+    }
+
+    &[disabled] {
+        pointer-events: none;
+        opacity: 0.3;
+    }
+
+}

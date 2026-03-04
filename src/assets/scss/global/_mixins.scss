@@ -1,0 +1,24 @@
+@mixin vp-767 {
+    @media (max-width: $vp-mobile) {
+        @content;
+    }
+}
+
+@mixin vp-1023 {
+    @media (max-width: $vp-tablet) {
+        @content;
+    }
+}
+
+@mixin active-link {
+
+    &::after {
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 100%;
+        content: "";
+        border-bottom: 1px solid $color-heliotrope;
+    }
+
+}
